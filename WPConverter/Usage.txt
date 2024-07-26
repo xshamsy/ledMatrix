@@ -1,0 +1,7 @@
+- Place the webpage in html/txt format in this folder
+- Open string.txt and copy the string
+
+OR
+- Run the script(after compiling) passing the webpage path as argument
+- Open string.txt and copy the string
+
