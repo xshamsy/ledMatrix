@@ -1,15 +1,17 @@
 <!DOCTYPE html>
 <html>
-  <head>
+
+<head>
     <title>LedMatrix</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="icon" href="data:,">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,700;1,700&display=swap"
+        rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital@0;1&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Rubik+Mono+One&display=swap" rel="stylesheet">
-    
+
     <style>
         .flex-website {
             display: flex;
@@ -28,12 +30,14 @@
             margin-left: 50px;
             margin-right: 100px;
         }
+
         .title {
             color: #0F3376;
             font-family: "Roboto Mono", monospace;
             font-weight: 700;
             font-size: 3.5em;
         }
+
         .categories {
             color: #0F3376;
             font-family: "Roboto Mono", monospace;
@@ -49,24 +53,28 @@
             margin-right: 200px;
             gap: 3px;
         }
-        .button { 
-            background-color: #edeade; 
-            border-radius: 100px; 
+
+        .button {
+            background-color: #edeade;
+            border-radius: 100px;
             border: 2px solid;
-            border-color:#0F3376;
-            padding: 42px 42px; 
-            cursor: pointer; 
-         }
-        .button:hover { 
-            background-color: #ffcccc; 
+            border-color: #0F3376;
+            padding: 42px 42px;
+            cursor: pointer;
         }
-        .button.active { 
-            background-color: #ff3131; 
-        } 
-        .button2 { 
-            background-color: #ff3131; 
+
+        .button:hover {
+            background-color: #ffcccc;
         }
-        
+
+        .button.active {
+            background-color: #ff3131;
+        }
+
+        .button2 {
+            background-color: #ff3131;
+        }
+
         .flex-arrows {
             display: flex;
             justify-content: flex-end;
@@ -75,20 +83,22 @@
             margin-right: 80px;
             margin-top: -320px;
         }
+
         .arrow {
-            background-color: #0F3376; 
-            padding: 15px 25px; 
-            font-size: 30px; 
+            background-color: #0F3376;
+            padding: 15px 25px;
+            font-size: 30px;
             color: white;
             border: 2px solid #0F3376;
-            border-radius: 90px; 
+            border-radius: 90px;
             margin-left: 80px;
-            cursor: pointer; 
+            cursor: pointer;
         }
-        .arrow:hover { 
-            background-color: #fdf4dc; 
-            color: #0F3376; 
-            border-color:#0F3376;
+
+        .arrow:hover {
+            background-color: #fdf4dc;
+            color: #0F3376;
+            border-color: #0F3376;
         }
 
         .flex-structure {
@@ -99,8 +109,9 @@
             flex-wrap: nowrap;
             margin-left: 80px;
         }
+
         .frame {
-            color: white; 
+            color: white;
             font-family: "Rubik Mono One", monospace;
             font-weight: 400;
             font-size: 3.5rem;
@@ -108,78 +119,89 @@
             margin-left: 110px;
 
         }
+
         .description {
             font-family: "Roboto Mono", monospace;
             font-weight: 700;
-            color: #0F3376; 
+            color: #0F3376;
             font-size: 2.5rem;
             margin-left: 50px;
             margin-top: 15px;
         }
+
         .name {
             width: 350px;
         }
+
         .duration {
             width: 175px;
         }
+
         input {
             font-family: "Roboto Mono", monospace;
             font-weight: 700;
             text-align: center;
             background-color: #edeade;
-            color: #0F3376; 
+            color: #0F3376;
             font-size: 2.5rem;
             font-weight: 400;
         }
+
         .oval {
-            background-color: #0F3376; 
+            background-color: #0F3376;
             border: solid #0F3376;
             border-radius: 90px;
-            padding: 40px 300px; 
-            margin-bottom:-50px;
+            padding: 40px 300px;
+            margin-bottom: -50px;
         }
+
         .rectangle {
-            border: 2px; 
-		    background-color: #fdf4dc; 
+            border: 2px;
+            background-color: #fdf4dc;
             border: solid #0F3376;
             border-radius: 90px;
-            padding: 200px 300px; 
+            padding: 200px 300px;
         }
+
         .rectangle_blue {
-            text-align: center; 
-            background-color: #0F3376; 
+            text-align: center;
+            background-color: #0F3376;
             border: solid #0F3376;
-            padding: 40px 300px; 
+            padding: 40px 300px;
             margin-top: -404px;
         }
+
         .flex-add {
             display: flex;
             align-items: stretch;
             justify-content: flex-start;
             gap: 210px;
         }
+
         .add {
-            background-color: #fdf4dc; 
-            padding: 20px 31px; 
-            font-size: 30px; 
+            background-color: #fdf4dc;
+            padding: 20px 31px;
+            font-size: 30px;
             color: #0F3376;
             border: 2px solid #0F3376;
-            border-radius: 90px; 
+            border-radius: 90px;
             margin-left: 80px;
             margin-top: -20px;
-            cursor: pointer; 
+            cursor: pointer;
         }
 
-        #add:hover { 
-            background-color: #25d366; 
-            color: #edeade; 
-            border-color:#25d366;
+        #add:hover {
+            background-color: #25d366;
+            color: #edeade;
+            border-color: #25d366;
         }
-        #remove:hover { 
-            background-color: #ff3131; 
-            color: #edeade; 
-            border-color:#ff3131;
+
+        #remove:hover {
+            background-color: #ff3131;
+            color: #edeade;
+            border-color: #ff3131;
         }
+
         .flex-done {
             flex-direction: row;
             justify-content: flex-end;
@@ -187,20 +209,23 @@
             display: flex;
             gap: 0px;
         }
+
         .done {
-            text-align: center; 
-            padding: 20px 40px; 
-            margin-top: 50px; 
-            font-size: 25px; 
-            color:white;
+            text-align: center;
+            padding: 20px 40px;
+            margin-top: 50px;
+            font-size: 25px;
+            color: white;
             border: none;
             border-radius: 100px;
             cursor: pointer;
         }
+
         #done {
             background-color: #25d366;
             margin-left: 50px;
         }
+
         #reset {
             background-color: #ff3131;
             margin-left: 135px;
@@ -217,6 +242,7 @@
                 margin: 0px;
                 margin-top: -10px;
             }
+
             .title {
                 font-size: 2.5em;
                 margin-top: 15px;
@@ -248,14 +274,14 @@
                 margin-bottom: 0.3rem;
                 gap: 3px;
             }
-            
-            .button { 
-                background-color: #edeade; 
-                border-radius: 100px; 
+
+            .button {
+                background-color: #edeade;
+                border-radius: 100px;
                 border: 2px solid;
-                border-color:#0F3376;
-                padding: 20px 20px; 
-                cursor: pointer; 
+                border-color: #0F3376;
+                padding: 20px 20px;
+                cursor: pointer;
             }
 
             .flex-arrows {
@@ -265,19 +291,21 @@
                 gap: 220px;
                 margin-top: -170px;
             }
+
             .arrow {
-                background-color: #0F3376; 
-                padding: 3px 10px; 
-                font-size: 20px; 
+                background-color: #0F3376;
+                padding: 3px 10px;
+                font-size: 20px;
                 color: white;
                 border: 2px solid #0F3376;
-                border-radius: 90px; 
-                cursor: pointer; 
+                border-radius: 90px;
+                cursor: pointer;
             }
-            .arrow:hover { 
-                background-color: #fdf4dc; 
-                color: #0F3376; 
-                border-color:#0F3376;
+
+            .arrow:hover {
+                background-color: #fdf4dc;
+                color: #0F3376;
+                border-color: #0F3376;
             }
 
             .flex-structure {
@@ -289,8 +317,9 @@
                 margin: 0px;
                 margin-top: 190px;
             }
+
             .frame {
-                color: white; 
+                color: white;
                 font-family: "Rubik Mono One", monospace;
                 font-weight: 400;
                 font-size: 2rem;
@@ -298,66 +327,75 @@
                 margin-left: 0px;
 
             }
+
             .description {
                 font-family: "Roboto Mono", monospace;
                 font-weight: 700;
-                color: #0F3376; 
+                color: #0F3376;
                 font-size: 1.5rem;
                 margin-left: 0px;
                 margin-top: -10.5px;
             }
+
             .name {
                 width: 160px;
             }
+
             .duration {
                 width: 60px;
             }
+
             input {
                 font-family: "Roboto Mono", monospace;
                 font-weight: 700;
                 text-align: center;
                 background-color: #edeade;
-                color: #0F3376; 
+                color: #0F3376;
                 font-size: 1.5rem;
                 font-weight: 400;
             }
+
             .oval {
-                background-color: #0F3376; 
+                background-color: #0F3376;
                 border: solid #0F3376;
                 border-radius: 90px;
-                padding: 20px 150px; 
-                margin-bottom:-25px;
+                padding: 20px 150px;
+                margin-bottom: -25px;
             }
+
             .rectangle {
-                border: 2px; 
-                background-color: #fdf4dc; 
+                border: 2px;
+                background-color: #fdf4dc;
                 border: solid #0F3376;
                 border-radius: 45px;
-                padding: 100px 150px; 
+                padding: 100px 150px;
             }
+
             .rectangle_blue {
-                text-align: center; 
-                background-color: #0F3376; 
+                text-align: center;
+                background-color: #0F3376;
                 border: solid #0F3376;
-                padding: 20px 150px; 
+                padding: 20px 150px;
                 margin-top: -203px;
             }
+
             .flex-add {
                 display: flex;
                 align-items: center;
                 justify-content: center;
                 gap: 170px;
             }
+
             .add {
-                background-color: #fdf4dc; 
-                padding: 1px 12.2px; 
-                font-size: 30px; 
+                background-color: #fdf4dc;
+                padding: 1px 12.2px;
+                font-size: 30px;
                 color: #0F3376;
                 border: 2px solid #0F3376;
-                border-radius: 90px; 
+                border-radius: 90px;
                 margin-left: 0px;
                 margin-top: -20px;
-                cursor: pointer; 
+                cursor: pointer;
             }
 
             .flex-done {
@@ -369,94 +407,96 @@
                 gap: 20px;
                 margin: 0px;
             }
+
             .done {
-                text-align: center; 
-                padding: 10px 20px; 
-                margin-top: 30px; 
-                font-size: 20px; 
-                color:white;
+                text-align: center;
+                padding: 10px 20px;
+                margin-top: 30px;
+                font-size: 20px;
+                color: white;
                 border: none;
                 border-radius: 100px;
                 cursor: pointer;
                 margin-bottom: 50px;
             }
         }
-
     </style>
-  </head>
+</head>
 
-    <body style="background-color: #fdf4dc;">
+<body style="background-color: #fdf4dc;">
 
     <div class="flex-heading">
-        <div> <p class="title"><u>LedMatrix</u></p> </div>
-        <div> 
+        <div>
+            <p class="title"><u>LedMatrix</u></p>
+        </div>
+        <div>
             <p class="categories">
-            <u>About</u> 
-            <u>Guide</u> 
-            <u>Credits</u>
-            </p> 
+                <u>About</u>
+                <u>Guide</u>
+                <u>Credits</u>
+            </p>
         </div>
     </div>
-        
+
     <div class="flex-website">
-            <div>
-                <div class="flex-buttons">
-                    <div><button id="0"  class="button"> </button></div>
-                    <div><button id="1"  class="button"> </button></div>
-                    <div><button id="2"  class="button"> </button></div>
-                    <div><button id="3"  class="button"> </button></div>
-                    <div><button id="4"  class="button"> </button></div>
-                    <div><button id="5"  class="button"> </button></div>
-                </div>
-            
-                <div class="flex-buttons">
-                    <button id="6"  class="button"> </button>
-                    <button id="7"  class="button"> </button>
-                    <button id="8"  class="button"> </button>
-                    <button id="9"  class="button"> </button>
-                    <button id="10"  class="button"> </button>
-                    <button id="11"  class="button"> </button>
-                </div>
+        <div>
+            <div class="flex-buttons">
+                <div><button id="0" class="button"> </button></div>
+                <div><button id="1" class="button"> </button></div>
+                <div><button id="2" class="button"> </button></div>
+                <div><button id="3" class="button"> </button></div>
+                <div><button id="4" class="button"> </button></div>
+                <div><button id="5" class="button"> </button></div>
+            </div>
 
-                <div class="flex-buttons">
-                    <button id="12"  class="button"> </button>
-                    <button id="13"  class="button"> </button>
-                    <button id="14"  class="button"> </button>
-                    <button id="15"  class="button"> </button>
-                    <button id="16"  class="button"> </button>
-                    <button id="17"  class="button"> </button>    
-                </div>
+            <div class="flex-buttons">
+                <button id="6" class="button"> </button>
+                <button id="7" class="button"> </button>
+                <button id="8" class="button"> </button>
+                <button id="9" class="button"> </button>
+                <button id="10" class="button"> </button>
+                <button id="11" class="button"> </button>
+            </div>
 
-                <div class="flex-buttons">
-                    <button id="18"  class="button"> </button>
-                    <button id="19"  class="button"> </button>
-                    <button id="20"  class="button"> </button>
-                    <button id="21"  class="button"> </button>
-                    <button id="22"  class="button"> </button>
-                    <button id="23"  class="button"> </button>
-                </div>
+            <div class="flex-buttons">
+                <button id="12" class="button"> </button>
+                <button id="13" class="button"> </button>
+                <button id="14" class="button"> </button>
+                <button id="15" class="button"> </button>
+                <button id="16" class="button"> </button>
+                <button id="17" class="button"> </button>
+            </div>
 
-                <div class="flex-buttons">
-                    <button id="24"  class="button"> </button>
-                    <button id="25"  class="button"> </button>
-                    <button id="26"  class="button"> </button>
-                    <button id="27"  class="button"> </button>
-                    <button id="28"  class="button"> </button>
-                    <button id="29"  class="button"> </button>
-                </div>
+            <div class="flex-buttons">
+                <button id="18" class="button"> </button>
+                <button id="19" class="button"> </button>
+                <button id="20" class="button"> </button>
+                <button id="21" class="button"> </button>
+                <button id="22" class="button"> </button>
+                <button id="23" class="button"> </button>
+            </div>
 
-                <div class="flex-buttons">
-                    <button id="30"  class="button"> </button>
-                    <button id="31"  class="button"> </button>
-                    <button id="32"  class="button"> </button>
-                    <button id="33"  class="button"> </button>
-                    <button id="34"  class="button"> </button>
-                    <button id="35"  class="button"> </button>
-                </div>
+            <div class="flex-buttons">
+                <button id="24" class="button"> </button>
+                <button id="25" class="button"> </button>
+                <button id="26" class="button"> </button>
+                <button id="27" class="button"> </button>
+                <button id="28" class="button"> </button>
+                <button id="29" class="button"> </button>
+            </div>
+
+            <div class="flex-buttons">
+                <button id="30" class="button"> </button>
+                <button id="31" class="button"> </button>
+                <button id="32" class="button"> </button>
+                <button id="33" class="button"> </button>
+                <button id="34" class="button"> </button>
+                <button id="35" class="button"> </button>
+            </div>
 
             <div class="flex-arrows">
-                <button id="prec" class="arrow" href="/000000000000000000000000000000000000"><</button>
-                <button id="next" class="arrow" href="/000000000000000000000000000000000000">></button>
+                <button id="prec" class="arrow" href="/000000000000000000000000000000000000"> &#60 </button>
+                        <button id="next" class="arrow" href="/000000000000000000000000000000000000">></button>
             </div>
 
         </div>
@@ -466,57 +506,75 @@
             <button class="oval"></button>
             <button class="rectangle"></button>
             <button class="rectangle_blue"></button>
-            <div> <p class="frame">Frame #1</p> </div>
+            <div>
+                <p class="frame">Frame #1</p>
+            </div>
 
-            <div> 
+            <div>
                 <p class="description">
                     <label id='nameLable' for='nameField'>Name:</label>
-                    <input id='nameField' type='text' maxlength='25' class ="name"></input>
+                    <input id='nameField' type='text' maxlength='25' class="name"></input>
                 </p>
                 <p class="description">
                     <label id='durationLable' for='durationField'>Duration:</label>
                     <input id='durationField' type='text' class="duration"> ms</input>
-                </p> 
+                </p>
             </div>
             <div class="flex-add">
                 <button id="remove" class="add" href="/000000000000000000000000000000000000">-</button>
                 <button id="add" class="add" href="/000000000000000000000000000000000000">+</button>
             </div>
             <div class="flex-done">
-                <button id="reset" class="done" onclick="document.location.href+='/000000000000000000000000000000000000';">Reset</button>
+                <button id="reset" class="done">Reset</button>
                 <button id="done" class="done">Done</button>
             </div>
         </div>
     </div>
 
     <div class="flex-heading">
-        <div> 
-            <p class="categories"><u>Privacy Policy</u></p> 
+        <div>
+            <p class="categories"><u>Privacy Policy</u></p>
         </div>
-        <p class="categories">2024 @MyAlexro @xshamsy</p> 
+        <p class="categories">2024 @MyAlexro @xshamsy</p>
 
     </div>
 
     <script>
         function toggleButtonColor(event) {
-          event.target.classList.toggle('active');
+            event.target.classList.toggle('active');
         }
         document.querySelectorAll('.button').forEach(button => {
-          button.addEventListener('click', toggleButtonColor);
+            button.addEventListener('click', toggleButtonColor);
         });
-  
-        document.getElementById('done').addEventListener('click', function() {
-          let vector = Array(36).fill(0); 
-          document.querySelectorAll('.button.active').forEach(button => {
-            let id = button.id;
-            let index = parseInt(id);
-            vector[index] = 1; 
-          });
-          let url = '/'; 
-          url += vector.join(''); 
-          location.href+=url;
-          console.log('Vector:', vector);
+
+        document.getElementById('done').addEventListener('click', function () {
+            let vector = Array(36).fill(0);
+            document.querySelectorAll('.button.active').forEach(button => {
+                let id = button.id;
+                let index = parseInt(id);
+                vector[index] = 1;
+            });
+            console.log('Vector:', vector);
+
+            let url = document.location.href;
+            if (url.indexOf("/") != -1) {
+                url = url.substring(0, url.indexOf("/"));
+            }
+
+            url += "/"+vector.join('');;
+            document.location.href = url;
         });
-      </script>
-    </body>
+
+        document.getElementById('reset').addEventListener('click', function () {
+            let url = document.location.href;
+            if (url.indexOf("/") != -1) {
+                url = url.substring(0, url.indexOf("/"));
+            }
+            url += "/000000000000000000000000000000000000";
+            document.location.href = url;
+        });
+
+    </script>
+</body>
+
 </html>
