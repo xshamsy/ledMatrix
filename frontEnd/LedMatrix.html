@@ -483,8 +483,8 @@
                 <button id="add" class="add" href="/000000000000000000000000000000000000">+</button>
             </div>
             <div class="flex-done">
-                <button id="reset" class="done" href="/000000000000000000000000000000000000">Reset</button>
-                <button id="done" class="done" href="">Done</button>
+                <button id="reset" class="done" onclick="document.location.href+='/000000000000000000000000000000000000';">Reset</button>
+                <button id="done" class="done">Done</button>
             </div>
         </div>
     </div>
@@ -514,7 +514,7 @@
           });
           let url = '/'; 
           url += vector.join(''); 
-          document.getElementById('done').href = url; 
+          location.href+=url;
           console.log('Vector:', vector);
         });
       </script>
